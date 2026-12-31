@@ -130,8 +130,18 @@
         <p>Follow the club and see where people are running.</p>
         <p><a class="button" href="https://www.strava.com/clubs/teamgloucester">Join the Strava group</a></p>
         <h3>Email list</h3>
-        <!-- TODO: replace this paragraph with the sign-up link or address. -->
-        <p>The list is where we announce each Sunday's location. Sign-up details are coming soon.</p>
+        <p>The list is where we announce each Sunday's location. Leave your name and email and we'll add you.</p>
+        <!-- Submissions go to the club's Formspree account. -->
+        <form class="signup" action="https://formspree.io/f/mjyrzaaz" method="POST">
+          <input type="hidden" name="_subject" value="Team Gloucester email list sign-up">
+          <!-- Spam trap: hidden from people, and Formspree discards entries that fill it in. -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <button class="button" type="submit">Join the email list</button>
+        </form>
       </div>
     </section>
   </main>
